@@ -105,7 +105,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 203
+    "width": 270.5,
+    "collapsed": true
   },
   "right": {
     "id": "a099871a45d90968",
@@ -216,6 +217,9 @@
   },
   "active": "74da9eb86cda5323",
   "lastOpenFiles": [
+    "source/_posts/LLM/2_RAG/8_RGA项目实战.md",
+    "1111test.md",
+    "source/_posts/LLM/2_RAG/project/12_代码实现_前端会话.md",
     "themes/yilia/source/img/llm/RAG/project/historysidebar_vue.png",
     "themes/yilia/source/img/llm/RAG/project/chat_ts.png",
     "themes/yilia/source/img/llm/RAG/project",
@@ -223,7 +227,6 @@
     "themes/yilia/source/img/llm/RAG",
     "themes/yilia/source/img/llm/新建文件夹",
     "source/_posts/LLM/2_RAG/project/11_代码实现_前端身份认证与请求.md",
-    "source/_posts/LLM/2_RAG/project/12_代码实现_前端会话.md",
     "source/_posts/LLM/2_RAG/project/12_代码实现_前端文档管理.md",
     "source/_posts/LLM/2_RAG/project/10_代码实现_前端配置.md",
     "source/_posts/LLM/2_RAG/project/1_项目设计.md",
@@ -246,7 +249,6 @@
     "source/_posts/LLM/2_RAG/project/4_代码实现_RAG Pipeline.md",
     "source/_posts/LLM/2_RAG/project/3_代码实现_检索模块.md",
     "source/_posts/LLM/2_RAG/project/img/详细实现/图_5工具层模块.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_4RAG工作流模块.md",
     "public/tags/项目/page/5/index.html",
     "public/tags/项目/page/5",
     "public/tags/项目/page/4/index.html",
@@ -261,7 +263,6 @@
     "public/img/deeplearning/code/pytorch/8_moden_rnn/8_search/3.png",
     "public/img/deeplearning/code/pytorch/8_moden_rnn/8_search/2.png",
     "public/img/deeplearning/code/pytorch/8_moden_rnn/8_search/1.png",
-    "public/img/deeplearning/code/pytorch/8_moden_rnn/5_encoder/1.png",
-    "public/img/deeplearning/code/pytorch/8_moden_rnn/6_seq_to_seq/2.png"
+    "public/img/deeplearning/code/pytorch/8_moden_rnn/5_encoder/1.png"
   ]
 }
