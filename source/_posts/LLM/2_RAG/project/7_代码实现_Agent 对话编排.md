@@ -107,6 +107,8 @@ backend/
 > 1. 一次query要做两次全量的save，可以优化成增量insert
 > 2. 历史消息的rag trace会丢失
 > 3. 无法判断用户输入的是一个补充信息还是别的问题
+> 4. response_content = _answer_resumed_rag_sync(pending_hitl, user_text, rag_result)  这里传入的是usertext，而不是累积的`hitl_answers`
+> 5. 调用agent的时候应该插入一个中间件，判断rag是否有hitl，不然可能有一次多余的llm调用
 ```python
 def chat_with_agent(
     user_text: str,
@@ -639,8 +641,8 @@ async def update_persistent_note(
 | 3   | `_agent_worker()`          | 流式入口中的内部函数，负责执行 Agent 并处理流式消息 |流式对话编排的总体流程与同步版本基本一致，主要区别是通过异步任务、消息队列和 SSE 实时输出执行过程：
 流式对话编排的总体流程与同步版本基本一致，主要区别是通过异步任务、消息队列和 SSE 实时输出执行过程：
 1. 先通过 SSE 发送初始进度，再与同步版本一样加载会话历史、长期记忆和待处理的 HITL 状态。
-2. 创建带有 `asyncio.Queue` 的流式 `ChatRequestContext`，并与同步版本一样先保存用户消息。
-3. 如果存在有效 `resume_state`，通过线程池恢复 RAG 并实时发送检索进度；否则通过 `agent.astream()` 和 `_agent_worker()` 流式执行 Agent。
+2. 创建带有 `asyncio.Queue` 的流式 `ChatRequestContext`，并与同步版本一样先保存用户消息。这里面消息队列本身起始通常用于一个线程的事件循环中的生产者消费者场景，但是在本项目中，通过线程池操作将rag放到子线程，然后用`loop.call_soon_threadsafe()` 跨线程传递消息，因此本项目中这个队列的作用就是在两个线程之间传递消息。
+3. 如果存在有效 `resume_state`，通过线程池恢复 RAG 并实时发送检索进度（额外开一个子线程执行rag检索）；否则通过 `agent.astream()` 和 `_agent_worker()` 流式执行 Agent。
 4. 逐步发送 AI 回复 Token，并从 RAG 结果或 `ctx.take_rag_trace()` 获取执行轨迹，判断是否再次触发 HITL，向前端发送 Trace 和 HITL 事件。
 5. 发送 SSE 结束标记 `[DONE]`，随后与同步版本一样更新 metadata、保存最终 AIMessage 和 RAG Trace，区别是长期记忆通过异步接口更新。
 

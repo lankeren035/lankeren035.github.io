@@ -6,16 +6,45 @@
       {
         "id": "c381587f2f0b44b4",
         "type": "tabs",
+        "dimension": 70,
         "children": [
           {
             "id": "74da9eb86cda5323",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "source/_posts/LLM/2_RAG/project/12_代码实现_前端会话.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
-            }
+              "title": "12_代码实现_前端会话"
+            },
+            "group": "845a650bf0f6cdb1"
+          }
+        ]
+      },
+      {
+        "id": "69bdc2c13c8b51ac",
+        "type": "tabs",
+        "dimension": 30,
+        "children": [
+          {
+            "id": "656c37d165eba97e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "source/_posts/LLM/2_RAG/project/12_代码实现_前端会话.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "12_代码实现_前端会话 的大纲"
+            },
+            "group": "845a650bf0f6cdb1"
           }
         ]
       }
@@ -76,7 +105,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 362.8333435058594
+    "width": 203
   },
   "right": {
     "id": "a099871a45d90968",
@@ -185,157 +214,39 @@
       "bases:新建数据库": false
     }
   },
-  "floating": {
-    "id": "dec8b79b3b303033",
-    "type": "floating",
-    "children": [
-      {
-        "id": "c93610a14b4d14b1",
-        "type": "window",
-        "children": [
-          {
-            "id": "8d44d02739430dfa",
-            "type": "tabs",
-            "dimension": 74.18952618453865,
-            "children": [
-              {
-                "id": "9dc737aaf08b97c0",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/1_项目设计.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "1_项目设计"
-                }
-              },
-              {
-                "id": "f4437788916af85d",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/2_代码实现_文档入库.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "2_代码实现_文档入库"
-                }
-              },
-              {
-                "id": "aefc801bf5fb10f1",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/3_代码实现_检索模块.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "3_代码实现_检索模块"
-                }
-              },
-              {
-                "id": "b4c14341c3d1dcc3",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/4_代码实现_RAG Pipeline.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "4_代码实现_RAG Pipeline"
-                }
-              },
-              {
-                "id": "c7af1ddff5b88391",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/5_代码实现_工具层.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "5_代码实现_工具层"
-                }
-              },
-              {
-                "id": "34c3cb4d288e32a2",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/6_代码实现_Agent 状态管理.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "6_代码实现_Agent 状态管理"
-                },
-                "group": "29bf984e29cfdc02"
-              },
-              {
-                "id": "07a7b1cad09a0047",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/7_代码实现_Agent 对话编排.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "7_代码实现_Agent 对话编排"
-                }
-              }
-            ],
-            "currentTab": 6
-          },
-          {
-            "id": "4a3f71e83a1ec271",
-            "type": "tabs",
-            "dimension": 25.81047381546135,
-            "children": [
-              {
-                "id": "7ccb745a64ac13c5",
-                "type": "leaf",
-                "state": {
-                  "type": "outline",
-                  "state": {
-                    "file": "source/_posts/LLM/2_RAG/project/6_代码实现_Agent 状态管理.md",
-                    "followCursor": false,
-                    "showSearch": false,
-                    "searchQuery": ""
-                  },
-                  "icon": "lucide-list",
-                  "title": "6_代码实现_Agent 状态管理 的大纲"
-                },
-                "group": "29bf984e29cfdc02"
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": -799,
-        "y": 0,
-        "width": 802,
-        "height": 956,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "b95251fbdfbce9e5",
+  "active": "74da9eb86cda5323",
   "lastOpenFiles": [
+    "themes/yilia/source/img/llm/RAG/project/historysidebar_vue.png",
+    "themes/yilia/source/img/llm/RAG/project/chat_ts.png",
+    "themes/yilia/source/img/llm/RAG/project",
+    "themes/yilia/source/img/llm/RAG/新建文件夹",
+    "themes/yilia/source/img/llm/RAG",
+    "themes/yilia/source/img/llm/新建文件夹",
+    "source/_posts/LLM/2_RAG/project/11_代码实现_前端身份认证与请求.md",
+    "source/_posts/LLM/2_RAG/project/12_代码实现_前端会话.md",
+    "source/_posts/LLM/2_RAG/project/12_代码实现_前端文档管理.md",
+    "source/_posts/LLM/2_RAG/project/10_代码实现_前端配置.md",
+    "source/_posts/LLM/2_RAG/project/1_项目设计.md",
+    "source/_posts/LLM/2_RAG/project/9_代码实现_API接口_文档管理层.md",
+    "source/_posts/LLM/2_RAG/project/0_环境配置.md",
+    "source/_posts/LLM/2_RAG/project/8_代码实现_API接口_会话层.md",
+    "source/_posts/LLM/2_RAG/project/13_代码实现_系统联调与测评部署.md",
+    "source/_posts/LLM/2_RAG/project/6_代码实现_Agent 状态管理.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_6Agent状态管理模块.md",
+    "source/_posts/LLM/2_RAG/project/7_代码实现_Agent 对话编排.md",
+    "source/_posts/LLM/2_RAG/project/2_代码实现_文档入库.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_13系统联调与测评部署.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_12前端文档管理模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_11前端会话与流式对话模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_10前端基础与身份认证模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_9文档管理模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_8API接口模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_7Agent对话编排模块.md",
+    "source/_posts/LLM/2_RAG/project/5_代码实现_工具层.md",
+    "source/_posts/LLM/2_RAG/project/4_代码实现_RAG Pipeline.md",
+    "source/_posts/LLM/2_RAG/project/3_代码实现_检索模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_5工具层模块.md",
+    "source/_posts/LLM/2_RAG/project/img/详细实现/图_4RAG工作流模块.md",
     "public/tags/项目/page/5/index.html",
     "public/tags/项目/page/5",
     "public/tags/项目/page/4/index.html",
@@ -343,36 +254,6 @@
     "public/img/job/database/ER.png",
     "public/img/job/database",
     "public/2026/11/07/LLM/2_RAG/project/img/详细实现/RAGTrace_字段解释表/index.html",
-    "public/2026/11/06/LLM/2_RAG/project/img/实现/图_2文档入库模块 1/index.html",
-    "public/2026/11/04/LLM/2_RAG/project/img/详细实现/项目实现/index.html",
-    "public/2026/11/04/LLM/2_RAG/project/img/详细实现/图_7Agent对话编排模块/index.html",
-    "public/2026/11/04/LLM/2_RAG/project/img/详细实现/图_6Agent状态管理模块/index.html",
-    "public/2026/11/04/LLM/2_RAG/project/img/详细实现/图_5工具层模块/index.html",
-    "source/_posts/LLM/2_RAG/project/6_代码实现_Agent 状态管理.md",
-    "source/_posts/LLM/2_RAG/project/7_代码实现_Agent 对话编排.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_7Agent对话编排模块.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_6Agent状态管理模块.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_7数据库ER关系.md",
-    "source/2_python异步编程.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_4RAG工作流模块.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_5工具层模块.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_4RAG工作流模块 1.md",
-    "source/_posts/LLM/2_RAG/project/5_代码实现_工具层.md",
-    "source/_posts/LLM/2_RAG/project/4_代码实现_RAG Pipeline.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_9HITL跨轮恢复.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_8三级分块与跨库关联.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_6数据存储与状态.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_5RAG决策流程.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_4检索与Evidence构建.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_1项目设计.md",
-    "source/_posts/LLM/2_RAG/project/img/设计/图_3文档入库流程.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/RAGTrace_字段解释表.md",
-    "source/_posts/LLM/2_RAG/project/3_代码实现_检索模块.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_3检索模块.md",
-    "source/_posts/LLM/2_RAG/project/2_代码实现_文档入库.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/项目实现.md",
-    "source/_posts/LLM/2_RAG/3_索引构建.md",
-    "source/_posts/LLM/2_RAG/project/img/详细实现/图_2文档入库模块.md",
     "themes/yilia/source/img/job/database/ER.png",
     "themes/yilia/source/img/llm/ER.png",
     "未命名.canvas",
@@ -381,7 +262,6 @@
     "public/img/deeplearning/code/pytorch/8_moden_rnn/8_search/2.png",
     "public/img/deeplearning/code/pytorch/8_moden_rnn/8_search/1.png",
     "public/img/deeplearning/code/pytorch/8_moden_rnn/5_encoder/1.png",
-    "public/img/deeplearning/code/pytorch/8_moden_rnn/6_seq_to_seq/2.png",
-    "public/img/deeplearning/code/pytorch/8_moden_rnn/6_seq_to_seq/1.png"
+    "public/img/deeplearning/code/pytorch/8_moden_rnn/6_seq_to_seq/2.png"
   ]
 }
